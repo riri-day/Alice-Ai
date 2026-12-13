@@ -1,4 +1,6 @@
 
+## Alice-Ai
+
 로컬 환경에서 인터넷 연결 없이 구동되는 AI 캐릭터 채팅 프로그램입니다.
 An offline, local AI character chat application designed for immersive interaction.
 
